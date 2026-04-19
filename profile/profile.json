@@ -1,0 +1,117 @@
+{
+  "personal": {
+    "first_name": "Rohith",
+    "last_name": "Ganni",
+    "email": "rohithganni79@gmail.com",
+    "phone": "(425) 725-0354",
+    "location": "Atlanta, GA, USA",
+    "linkedin": "https://www.linkedin.com/in/rohith-ganni/",
+    "github": "http://github.com/RohithGSVV",
+    "portfolio": null
+  },
+  "work_authorization": "F-1 STEM OPT",
+  "willing_to_relocate": true,
+  "require_sponsorship": true,
+  "experience_years": 4,
+  "current_salary": null,
+  "desired_salary_min": 150000,
+  "desired_salary_max": 170000,
+  "notice_period_weeks": 2,
+  "summary": "Software Engineer with 4+ years of experience designing and operating cloud-native data platforms, ML pipelines, and AI-driven analytics systems. Proven expertise in Databricks, Snowflake, AWS, Delta Lake, Apache Iceberg, and Unity Catalog, supporting fraud detection, secure data collaboration, and production AI agents. Strong background in end-to-end data engineering, MLOps, and infrastructure automation using Python, SQL, Terraform, and cloud services.",
+  "education": [
+    {
+      "degree": "Masters in Data Science and Analytics",
+      "school": "Georgia State University, J. Mack Robinson College of Business",
+      "graduation_year": 2024,
+      "gpa": 4.0
+    }
+  ],
+  "experience": [
+    {
+      "title": "Data Engineer",
+      "company": "FIS Global",
+      "start": "2025-04",
+      "end": "present",
+      "description": "Built and operated a unified Data Lakehouse supporting fraud detection and real-time data ingestion for issuer-side credit card transactions. Architected Spark and Python ETL pipelines across Delta Lake and Apache Iceberg, improved query performance by 25%, enabled natural-language analytics with Databricks Genie and Mosaic AI Agents, and automated infrastructure and governance workflows using Terraform, Docker, and Kubernetes."
+    },
+    {
+      "title": "AI Software Engineer Intern",
+      "company": "Eve Companion",
+      "start": "2024-06",
+      "end": "2024-08",
+      "description": "Developed a real-time text classification pipeline using Hugging Face Transformers for zero-shot language detection, optimized LLM inference workflows, worked with StyleTTS 2 for text-to-speech, and built analytics dashboards with React.js, D3.js, FastAPI, and REST APIs."
+    },
+    {
+      "title": "Data Scientist",
+      "company": "DENSO Corporation",
+      "start": "2020-04",
+      "end": "2023-05",
+      "description": "Designed real-time vehicle telemetry pipelines with Apache Kafka, built predictive models for failure forecasting from time-series sensor data, implemented NLP and MLOps workflows on Azure, developed Power BI dashboards, and automated CI/CD using Azure DevOps, Jenkins, and Git."
+    },
+    {
+      "title": "Junior Data Analyst",
+      "company": "Edu Grad",
+      "start": "2019-03",
+      "end": "2019-11",
+      "description": "Developed a real-time online proctoring tool with Django, PyTorch, and OpenCV, monitored data quality across 10,000 records using Python and SQL, and created reports and dashboards to support AI/ML teams."
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "SQL",
+      "Java",
+      "Scala",
+      "C++"
+    ],
+    "frameworks": [
+      "FastAPI",
+      "Flask",
+      "TensorFlow",
+      "LangChain",
+      "React.js",
+      "Django"
+    ],
+    "tools": [
+      "Databricks",
+      "Snowflake",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Apache Spark",
+      "Apache Kafka",
+      "Airflow",
+      "dbt",
+      "Delta Lake",
+      "Apache Iceberg",
+      "Unity Catalog",
+      "Power BI",
+      "Looker Studio",
+      "Tableau",
+      "MongoDB",
+      "Cassandra",
+      "FAISS",
+      "Pinecone"
+    ],
+    "soft_skills": [
+      "Cross-functional collaboration",
+      "Team leadership",
+      "Project management",
+      "Problem-solving"
+    ]
+  },
+  "cover_letter_template": "I am excited to apply for the {job_title} role at {company}. With 4+ years of experience in software engineering, data engineering, and AI-driven analytics, I bring strong expertise in Python, SQL, Databricks, Snowflake, Spark, and cloud-native data platforms. I am particularly drawn to {company} because of its reputation for {company_strength}. I believe my background in building scalable data platforms, ML pipelines, and production AI solutions makes me an excellent fit for this role.",
+  "common_answers": {
+    "why_this_company": "I\u2019m drawn to companies that are solving meaningful problems with strong engineering and data foundations. My background in cloud-native data platforms, machine learning pipelines, and AI-powered analytics aligns well with teams building scalable, data-driven products.",
+    "greatest_strength": "My greatest strength is translating complex data and AI requirements into production-ready systems. I\u2019ve built governed lakehouse platforms, real-time pipelines, and AI-enabled analytics solutions that balance scalability, reliability, and business impact.",
+    "greatest_weakness": "Earlier in my career, I sometimes spent too much time optimizing before getting stakeholder feedback. I\u2019ve improved by validating quickly, prioritizing impact, and iterating based on measurable outcomes.",
+    "where_5_years": "In five years, I see myself in a senior engineering role leading large-scale data and AI initiatives, mentoring other engineers, and driving architecture decisions for high-impact platforms.",
+    "why_leaving": "I\u2019m looking for a role where I can apply my experience in data engineering, ML systems, and AI platforms to broader product and business challenges, while continuing to grow technically and take on greater ownership.",
+    "remote_preference": "I\u2019m flexible and open to remote, hybrid, or on-site roles, and I\u2019m also willing to relocate for the right opportunity.",
+    "diversity_statement": "I value inclusive teams because diverse perspectives lead to better ideas, stronger collaboration, and better products. I strive to work respectfully across functions and contribute to environments where everyone can do their best work.",
+    "salary_expectation": "I\u2019m targeting roles around $150,000 base, depending on the overall compensation package, scope of the role, and growth opportunity."
+  }
+}
